@@ -47,7 +47,6 @@ app/src/main
 │ └── values # strings.xml, styles.xml, colors.xml
 └── AndroidManifest.xml # регистрация MainActivity и AuthorActivity
 
-text
 
 ## Экраны
 
